@@ -26,9 +26,10 @@ module Postmark
   end
 
   HEADERS = {
-    'User-Agent'   => "Postmark Ruby Gem v#{VERSION}",
-    'Content-type' => 'application/json',
-    'Accept'       => 'application/json'
+    'User-Agent'      => "Postmark Ruby Gem v#{VERSION}",
+    'Content-type'    => 'application/json',
+    'Accept'          => 'application/json',
+    'Accept-Encoding' => 'identity'
   }
 
   extend self
